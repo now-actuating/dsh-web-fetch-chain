@@ -13,3 +13,5 @@ The default five triage labels (needs-triage, needs-info, ready-for-agent, ready
 ### Domain docs
 
 Single-context: root `GLOSSARY.md` and `docs/adr/`. See `docs/agents/domain.md`.
+
+Pushing branches needs no user approval; pushing tags needs user approval.
